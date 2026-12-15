@@ -1,0 +1,10 @@
+{
+  "project": "my-app",
+  "budget": {
+    "amount": 100.0,
+    "spent": 0.0,
+    "currency": "USD",
+    "hours": 10.0,
+    "hours_spent": 0.0
+  }
+}

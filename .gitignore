@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.next3-*
+/next3.json
